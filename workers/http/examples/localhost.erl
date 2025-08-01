@@ -4,7 +4,7 @@
 
 [ {make_install, 
     [
-        {git, "https://github.com/gojekfarm/mzbench.git"},
+        {git, "https://github.com/VivekPipaliya23/mzbench.git"},
         {dir, "workers/http"}
     ]
   },

@@ -60,7 +60,7 @@ Install and start the MZBench API server:
 
 ```bash
 # Clone the current MZBench source code
-git clone https://github.com/gojekfarm/mzbench.git
+git clone https://github.com/VivekPipaliya23/mzbench.git
 
 # Install Python requirements
 sudo pip install -r mzbench/requirements.txt
@@ -293,7 +293,7 @@ Default value: `none`
 
 The MZBench git repository used to deploy worker nodes.
 
-By default, the MZBench source code is taken from <https://github.com/gojekfarm/mzbench.git>.
+By default, the MZBench source code is taken from <https://github.com/VivekPipaliya23/mzbench.git>.
 
 
 ### node_commit

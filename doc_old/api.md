@@ -119,7 +119,7 @@ If the benchmark is still running, the logs will be streamed continuously until 
 ```bash
 $ curl http://mzbench.myserver.com/logs?id=122
 12:17:16.000 [info] [ API ] Node repo: {git_install_spec,
-                                        "https://github.com/gojekfarm/mzbench.git",
+                                        "https://github.com/VivekPipaliya23/mzbench.git",
                                         "2729662cb1a393f66b84b25b27f58190afd43e85",
                                         "node"}
 ...
